@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Iron Lady Program Management</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h2>📋 Iron Lady Internal Program Management System</h2>
+
+<div class="form">
+    <input type="text" id="programName" placeholder="Program Name">
+    <input type="text" id="trainerName" placeholder="Trainer Name">
+    <button onclick="addProgram()">Add Program</button>
+</div>
+
+<table>
+    <thead>
+        <tr>
+            <th>ID</th>
+            <th>Program Name</th>
+            <th>Trainer</th>
+            <th>Actions</th>
+        </tr>
+    </thead>
+    <tbody id="programTable"></tbody>
+</table>
+
+<script src="script.js"></script>
+</body>
+</html>
